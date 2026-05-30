@@ -74,7 +74,7 @@ export default function Home({ tasks }) {
 
   return (
     <section className="space-y-6">
-      <div className="flex flex-col gap-4 rounded-3xl border border-slate-200 bg-white p-6 shadow-sm md:flex-row md:items-center md:justify-between">
+      <div className="flex flex-col gap-4 rounded-3xl border border-slate-200 bg-slate-50 p-6 shadow-sm md:flex-row md:items-center md:justify-between">
         <div>
           <h1 className="text-2xl font-semibold text-slate-900 sm:text-3xl">Task Manager</h1>
           <p className="mt-2 text-sm leading-6 text-slate-600">
@@ -89,7 +89,7 @@ export default function Home({ tasks }) {
         </Link>
       </div>
 
-      <div className="grid gap-4 sm:grid-cols-2 xl:grid-cols-4">
+      <div className="grid gap-4 rounded-3xl border border-slate-200 bg-slate-50 p-6 shadow-sm sm:grid-cols-2 xl:grid-cols-4">
         <label className="space-y-2 text-sm font-semibold text-slate-700">
           <span>Search</span>
           <input
@@ -158,7 +158,7 @@ export default function Home({ tasks }) {
         onSort={handleSort}
       />
 
-      <div className="flex flex-col gap-3 rounded-3xl border border-slate-200 bg-white p-5 text-sm text-slate-700 shadow-sm sm:flex-row sm:items-center sm:justify-between">
+      <div className="flex flex-col gap-3 rounded-3xl border border-slate-200 bg-slate-50 p-5 text-sm text-slate-700 shadow-sm sm:flex-row sm:items-center sm:justify-between">
         <span>Showing {paginatedTasks.length} of {filteredTasks.length} tasks</span>
         <div className="flex flex-wrap gap-2">
           <button

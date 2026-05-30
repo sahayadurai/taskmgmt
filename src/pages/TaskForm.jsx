@@ -72,7 +72,7 @@ export default function TaskForm({ tasks = [], onSubmit }) {
   if (editing && !task) {
     return (
       <section className="space-y-6">
-        <div className="rounded-3xl border border-slate-200 bg-white p-8 text-center shadow-sm">
+        <div className="rounded-3xl border border-slate-200 bg-slate-50 p-8 text-center shadow-sm">
           <h2 className="text-2xl font-semibold text-slate-900">Task not found</h2>
           <p className="mt-3 text-slate-600">The task you are trying to edit does not exist.</p>
           <button
@@ -88,14 +88,14 @@ export default function TaskForm({ tasks = [], onSubmit }) {
 
   return (
     <section className="space-y-6">
-      <div className="rounded-3xl border border-slate-200 bg-white p-6 shadow-sm">
+      <div className="rounded-3xl border border-slate-200 bg-slate-50 p-6 shadow-sm">
         <h1 className="text-2xl font-semibold text-slate-900">{editing ? 'Edit Task' : 'Create Task'}</h1>
         <p className="mt-2 text-sm leading-6 text-slate-600">
           {editing ? 'Update the task details and save your changes.' : 'Fill out the form to create a new task.'}
         </p>
       </div>
 
-      <form className="space-y-8 rounded-3xl border border-slate-200 bg-white p-6 shadow-sm" onSubmit={handleSubmit} noValidate>
+      <form className="space-y-8 rounded-3xl border border-slate-200 bg-slate-50 p-6 shadow-sm" onSubmit={handleSubmit} noValidate>
         <div className="grid gap-6 lg:grid-cols-2">
           <label className="space-y-3 text-sm font-semibold text-slate-700">
             <span>Title</span>

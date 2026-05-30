@@ -9,7 +9,7 @@ export default function DeleteTask({ tasks, deleteTask }) {
   if (!task) {
     return (
       <section className="space-y-6">
-        <div className="rounded-3xl border border-slate-200 bg-white p-8 text-center shadow-sm">
+        <div className="rounded-3xl border border-slate-200 bg-slate-50 p-8 text-center shadow-sm">
           <h2 className="text-2xl font-semibold text-slate-900">Task not found</h2>
           <p className="mt-3 text-slate-600">The task you are trying to delete could not be found.</p>
           <button
@@ -30,11 +30,11 @@ export default function DeleteTask({ tasks, deleteTask }) {
 
   return (
     <section className="space-y-6">
-      <div className="rounded-3xl border border-slate-200 bg-white p-6 shadow-sm">
+      <div className="rounded-3xl border border-slate-200 bg-slate-50 p-6 shadow-sm">
         <h1 className="text-2xl font-semibold text-slate-900">Delete Task</h1>
         <p className="mt-2 text-sm leading-6 text-slate-600">Confirm removal of this task from your list.</p>
       </div>
-      <div className="rounded-3xl border border-rose-200 bg-rose-50 p-8 shadow-sm">
+      <div className="rounded-3xl border border-rose-200 bg-rose-50/80 p-8 shadow-sm">
         <h2 className="text-xl font-semibold text-rose-900">Delete task?</h2>
         <p className="mt-3 text-slate-700">
           <strong>{task.title}</strong> will be removed permanently. This action cannot be reversed.

@@ -15,7 +15,7 @@ export default function TaskTable({ tasks, sortBy, sortOrder, onSort }) {
   }
 
   return (
-    <div className="overflow-hidden rounded-3xl border border-slate-200 bg-white shadow-sm">
+    <div className="overflow-hidden rounded-3xl border border-slate-200 bg-slate-50 shadow-sm">
       <table className="min-w-full text-left text-sm text-slate-700">
         <thead className="bg-slate-50">
           <tr>
